@@ -49,6 +49,18 @@ The objective of this project was to transform raw E-commerce data into meaningf
 - **Concepts:** Joins, Aggregate Functions, Subqueries, CTEs, Window Functions, Data Analysis
 - **Approach:** Relational Database Design and Business Analysis
 
+Dashboard highlights:
+Revenue and sales performance overview
+Customer and order activity insights
+Product and category performance analysis
+Monthly revenue trends and growth patterns
+Interactive visuals for quicker exploration and comparison
+Tools & technologies: Microsoft SQL Server, SQL, Relational Database Design, Data Analysis, Dashboard Development
+
+## Dashboard preview
+
+
+
 ### Project Outcome
 
 This project strengthened my understanding of SQL-based data analysis and helped me apply database concepts to practical business scenarios. It provided hands-on experience in analysing E-commerce operations and converting query results into meaningful insights that can support business decision-making.
