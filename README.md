@@ -59,7 +59,9 @@ Tools & technologies: Microsoft SQL Server, SQL, Relational Database Design, Dat
 
 ## Dashboard preview
 
+https://github.com/chiraggoel211/E_commerce_Business_Project/blob/main/e_commerce_analysis_dashboard%20.jpeg
 
+The dashboard brings the key SQL findings together in a clear, visual format, allowing users to monitor business performance without digging through raw query results. It provides a consolidated view of revenue, customer activity, product performance, and sales trends, making it easier to spot patterns and support data-driven decisions
 
 ### Project Outcome
 
